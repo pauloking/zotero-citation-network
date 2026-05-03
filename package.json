@@ -1,0 +1,24 @@
+{
+  "name": "zotero-citation-network",
+  "version": "1.0.0",
+  "description": "Visualize citation relationships between papers in your Zotero library",
+  "author": "Hermes Agent",
+  "license": "MIT",
+  "keywords": [
+    "zotero",
+    "citation",
+    "network",
+    "visualization",
+    "academic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/zotero-citation-network"
+  },
+  "scripts": {
+    "build": "zip -r citation-network.xpi manifest.json bootstrap.js src/ locale/ skin/",
+    "dev": "echo 'Development mode - install in Zotero for testing'"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

@@ -1,0 +1,19 @@
+{
+	"manifest_version": 2,
+	"name": "Citation Network Visualizer",
+	"version": "1.0.0",
+	"description": "Visualize citation relationships between papers in your Zotero library",
+	"author": "Hermes Agent",
+	"homepage_url": "https://github.com/your-username/zotero-citation-network",
+	"icons": {
+		"48": "skin/icon48.png",
+		"96": "skin/icon96.png"
+	},
+	"applications": {
+		"zotero": {
+			"id": "citation-network@hermes-research.com",
+			"strict_min_version": "7.0",
+			"strict_max_version": "9.9.9"
+		}
+	}
+}
